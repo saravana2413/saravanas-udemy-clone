@@ -1,0 +1,333 @@
+*{
+
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+
+    font-family: "Gabarito", sans-serif
+}
+.container{
+
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: solid 1px black;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 1;
+}
+
+.sec-1__heading{
+color:magenta;
+
+}
+
+.sec-2{
+
+    border: solid 1px black;
+    width: 60%;
+    border-radius: 30px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 8px;
+
+}
+
+.sec-2 input{
+
+    width: 90%;
+    border: none;
+}
+
+.sec-2 input:focus{
+
+    outline: none;
+}
+
+.sec-3{
+
+    gap: 10px;
+    display: flex;
+    align-items: center;
+  
+}
+.sec-3__mylearning{
+
+    position: relative;
+    cursor: pointer;
+        
+}
+
+.sec-3__mylearning__popup{
+
+position: absolute;
+background-color: white;
+    border: solid 1px black;
+    width: 100px;
+    padding: 10px;
+    top:150%;
+    right: 0;
+    display: none;
+
+}
+.sec-3__mylearning:hover .sec-3__mylearning__popup{
+
+    display: block;
+}
+
+.sec-4{
+
+display: none;
+
+}
+
+.nav-bar{
+
+    display: flex;
+    padding: 8px;
+    justify-content: space-around;
+    border-bottom: solid black 1px;
+}
+
+.nav-bar p{
+background-color: magenta;
+padding: 8px;
+border-radius: 30px;
+cursor: pointer;
+border: 1px solid magenta;
+box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+
+.nav-bar p:hover{
+
+transition: 1s;
+background-color: transparent;
+border: 1px solid magenta;
+color: magenta;
+
+}
+
+.sale-img{
+
+position: relative;
+}
+
+.sale-img img{
+
+    width: 100%;
+    
+
+}
+.sale-img__offer{
+
+border: 1px solid black;
+padding: 1%;
+width:35%;
+top:10%;
+left:  5%;
+position: absolute;
+color: black;
+background-color: white;
+opacity: 0;
+animation-name: zoom;
+animation-duration: 2s;
+animation-fill-mode: forwards;
+
+}
+
+@keyframes zoom{
+
+0%{
+
+    transform:scale(0);
+    opacity: 0;
+}
+100%{
+transform: scale(1);
+    opacity: 1;
+
+}
+
+}
+.recommended{
+
+    padding: 10px;
+    
+}
+.recommended__card{
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.course-card{
+
+    width:300px;
+}
+.recommended__card img{
+
+    width: 100%;
+
+}
+
+.recommended__desc{
+
+    margin-bottom: 10px;
+}
+
+.topic-container{
+margin-top: 10px;
+
+    
+}
+
+.topic-container__course{
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+    
+
+}
+
+.topic-container__course p{
+
+    border: solid 2px grey;
+    padding: 10px;
+    flex-grow: 1;
+    flex-basis: 25%;   
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    color: black;
+    z-index: 1;
+
+}
+
+.topic-container__course p::before{
+content: "";
+position: absolute;
+inset: 0;
+ z-index: -1;
+background-color: grey;
+transform: scaleX(0);
+transform-origin: left;
+transition: 1s;
+
+}
+
+.topic-container__course p:hover::before{
+
+transform: scaleX(1);
+
+}
+
+
+.topic-container__course p:hover{
+
+
+color: white;
+
+}
+
+/* .topic-container__course p:hover{
+
+transition: 1s;
+background-color: grey;
+border: 1px solid grey;
+
+}
+ */
+
+.popular{
+
+    margin-top: 10px;
+
+}
+
+.footer{
+    margin-top: 10px;
+    background-color: black;
+    color: white;
+
+}
+
+.footer-sec-1{
+
+    display: flex;
+    
+}
+
+.footer-sec-1 p{
+
+    padding: 20px;
+    gap: 10px;
+    font-size: 18px;
+}
+
+.footer-sec-2{
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer__footer-sec-2__title{
+
+    margin-left: 15px;
+}
+
+
+
+
+/* Media querry */
+
+@media screen and (max-width:800px){
+
+body{
+
+    font-size: 10px;
+}
+
+
+}
+
+
+@media screen and (max-width:600px) {
+
+    .nav-bar{
+
+        display: none;
+
+    }
+.sec-4{
+
+display: block;
+display: flex;
+align-items: center;
+
+}
+.sec-3{
+
+    display: none;
+}
+
+..sale-img__offer{
+
+
+}
+
+.course-card{
+
+flex-basis: 40%;
+
+}
+}
+
